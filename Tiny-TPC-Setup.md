@@ -27,7 +27,7 @@ Got feedback from Flor about space, TSW, setup, and action items.
 * This paperwork is needed before conducting any testing. The setup needs to be ready to be tested before completing this paperwork; Requires schematic diagram of the electronics.
 
 ## Electrical/Technical Support
-*Need to discuss with Joseph
+* Need to discuss with Joseph
 * Techs leave at 3:30 pm and come at 7:00 am. 
 
 ## Training 
