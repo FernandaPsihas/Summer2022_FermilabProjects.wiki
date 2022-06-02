@@ -39,4 +39,10 @@ Got feedback from Flor about space, TSW, setup, and action items.
 
 * There is no 2 person rule. Just one person can work in the PAB alone at a time.
 
+## Resources 
 
+LArTPC docdb: [https://lartpc-docdb.fnal.gov](https://lartpc-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=1331) 
+For access, select Single sign-on, sign in with services account, and request access if necessary. 
+
+Blanche drawings: 
+https://lartpc-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=1331 
