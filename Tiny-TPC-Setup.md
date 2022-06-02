@@ -35,5 +35,8 @@ Got feedback from Flor about space, TSW, setup, and action items.
 * Building Training (?)
 * Raofa's ID card does not have a chip. So, we need to find another way for her to access the building. 
 
+## General
+
+* There is no 2 person rule. Just one person can work in the PAB alone at a time.
 
 
